@@ -1,6 +1,6 @@
 Welcome to the SOEN341-GAVDAGS wiki!
 
-**Week 1** 
+**Sprint 1** 
 
 Meeting time: 31/1/2025 @ 5:45 pm 
 
