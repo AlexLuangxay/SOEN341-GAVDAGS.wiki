@@ -4,7 +4,7 @@ Meeting summary: In today's meeting, we discussed progress on the chat applicati
 
 Meeting time: 7/3/2025 @ 5:45 pm
 
-Meeting summary: In today's meeting, we reviewed the user authentication system and discussed strategies to enhance security. The current implementation was assessed for vulnerabilities, and the team agreed to implement additional encryption layers for password storage. Additionally, the team decided to introduce session tokens with expiration to mitigate unauthorized access risks. The development timeline for these enhancements was finalized, with completion expected before the next sprint review.
+Meeting summary: In today's meeting, we reviewed the user authentication system and discussed strategies to enhance security. The current implementation was assessed for vulnerabilities. Additionally, the team decided to introduce session tokens with expiration to mitigate unauthorized access risks. The development timeline for these enhancements was finalized, with completion expected before the next sprint review.
 
 Meeting time: 14/3/2025 @ 5:45 pm
 
